@@ -2,8 +2,9 @@ import { getRequestConfig } from "next-intl/server";
 import { routing } from "./routing";
 
 export default getRequestConfig(async ({ locale }) => {
+  // locale puede venir undefined en build/SSR, así que lo normalizamos
   const safeLocale = routing.locales.includes(locale as any)
-    ? locale
+    ? (locale as string)
     : routing.defaultLocale;
 
   return {
