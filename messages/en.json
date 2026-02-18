@@ -1,0 +1,130 @@
+{
+  "nav": {
+    "projects": "Projects",
+    "experience": "Experience",
+    "contact": "Contact",
+    "language": "Language"
+  },
+  "footer": {
+    "line1": "Focused on impact, architecture, and outcomes.",
+    "line2": "Deployed on Vercel · Next.js + TypeScript"
+  },
+  "home": {
+    "kicker": "Full-Stack Developer · Angular / .NET · Azure · ETL / CRM",
+    "headline": "Full‑Stack Angular/.NET focused on architecture, integration, and reliable delivery.",
+    "summary": "Recruiter-ready portfolio: real projects, architecture decisions, and clear ownership signals. Seeking remote roles with impact across product and operations (Azure/DevOps/ETL/CRM).",
+    "ctaProjects": "View projects",
+    "ctaCV": "Download CV",
+    "ctaLinkedIn": "LinkedIn",
+    "cvHref": "/cv/Agustin-Guerrero-EN.pdf",
+    "linkedinHref": "https://www.linkedin.com/",
+    "positioningTitle": "What you get (seniority signals)",
+    "positioning1": "Architecture: modularity, quality, performance, maintainability.",
+    "positioning2": "Delivery: CI/CD, reliable releases, traceability, documentation.",
+    "positioning3": "Business: prioritization, risk reduction, metrics-driven focus.",
+    "projectsTitle": "Selected projects",
+    "projectsSubtitle": "Enterprise + product-oriented cases.",
+    "seeAll": "Project details →",
+    "skillsTitle": "Stack and strengths",
+    "skillsSubtitle": "Technologies and capabilities I use to deliver value.",
+    "skillsFrontend": "Frontend",
+    "skillsFrontendList": "Angular, TypeScript, Next.js, pragmatic UI/UX, performance",
+    "skillsBackend": "Backend",
+    "skillsBackendList": ".NET (C#), REST APIs, patterns, integration, security",
+    "skillsCloud": "Cloud / Data",
+    "skillsCloudList": "Azure, DevOps, ETL, SQL Server, Dynamics 365 CRM",
+    "p1": {
+      "title": "TEA+ · AI-powered routines",
+      "tagline": "Routine planner with visual supports and adaptive recommendations.",
+      "h1": "Caregiver-focused UX: clarity, reduced friction, accessibility.",
+      "h2": "Data model for routines and daily progress (metrics + consistency).",
+      "h3": "Scalable to multi-profile and multi-context (home/school).",
+      "a1": "Domain separation (profile/routine/insights).",
+      "a2": "AI/prompt layer decoupled from UI.",
+      "a3": "Caching + read-performance strategy."
+    },
+    "p2": {
+      "title": "Theme Park Ticketing",
+      "tagline": "Purchase flow: calendar, cart, checkout and business rules.",
+      "h1": "Complex state: availability, pricing, promos and constraints.",
+      "h2": "Conversion-oriented UX: clear steps and validations.",
+      "h3": "Robust API integrations and reliable persistence.",
+      "a1": "Modular Angular frontend + state management.",
+      "a2": ".NET API with validations and explicit contracts.",
+      "a3": "Observability and traceability across checkout."
+    },
+    "p3": {
+      "title": "DWHtoCRM · ETL into Dynamics 365",
+      "tagline": "Data integration with consistency, mapping control, and quality.",
+      "h1": "Normalization and business rules for CRM entities.",
+      "h2": "Prevention of OptionSet/reference-related failures.",
+      "h3": "Data quality and reconciliation approach.",
+      "a1": "Stage-based ETL pipelines with validations.",
+      "a2": "Explicit mapping + audit-ready logging.",
+      "a3": "Retry and recovery strategy."
+    },
+    "pill1": "Full‑Stack Angular/.NET",
+    "pill2": "Azure · DevOps · ETL",
+    "pill3": "Product + Architecture",
+    "name": "Agustín Guerrero",
+    "title": "Full‑Stack Developer (Angular · .NET)",
+    "location": "Bahía de Banderas / Puerto Vallarta, MX · Remote",
+    "focusTitle": "Focus",
+    "focus1": "Enterprise systems: critical modules, integrations, stability.",
+    "focus2": "Architecture: modularity, performance, maintainability, DX.",
+    "focus3": "Delivery: CI/CD, traceability, documentation, quality.",
+    "ctaEmail": "Email me",
+    "ctaGitHub": "GitHub",
+    "emailHref": "mailto:jagr15690@gmail.com",
+    "githubHref": "https://github.com/jaguerrer0",
+    "salaryNote": "Target: remote roles with senior scope and aligned compensation (~90k MXN, depending on arrangement/scope).",
+    "stat1": {
+      "k": "Focus",
+      "v": "Angular/.NET · Enterprise delivery"
+    },
+    "stat2": {
+      "k": "Strength",
+      "v": "Integrations · ETL · Dynamics 365"
+    },
+    "stat3": {
+      "k": "Target",
+      "v": "≈ 90k MXN (scope-dependent)"
+    }
+  },
+  "projects": {
+    "title": "Projects",
+    "subtitle": "Detail and evidence of technical + business thinking.",
+    "note": "Add screenshots, repo links (if applicable), and C4 diagrams. Keep the focus on impact.",
+    "b1": "Problem → solution → outcomes",
+    "b2": "Architecture decisions and trade-offs",
+    "b3": "Performance, security, reliability"
+  },
+  "experience": {
+    "title": "Experience",
+    "subtitle": "Ownership-oriented summary with seniority signals.",
+    "role1": {
+      "title": "Full-Stack (Angular / .NET) · Enterprise delivery",
+      "desc": "Building and maintaining critical modules with stability and outcomes in mind.",
+      "a": ".NET APIs with clear contracts and validations.",
+      "b": "Angular UI with reusable components and performance.",
+      "c": "Integration and troubleshooting in real environments."
+    },
+    "role2": {
+      "title": "Integrations / ETL · Dynamics 365",
+      "desc": "Pipelines, mappings, and data quality with traceability.",
+      "a": "Entity mapping and business rules for CRM.",
+      "b": "Logging and audit trail for fast diagnosis.",
+      "c": "Incident reduction via early validation."
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "If you need technical ownership and reliable delivery.",
+    "line1": "Open to remote LATAM roles. Focus: Angular/.NET, Azure, Integrations, Product.",
+    "ctaLinkedIn": "Connect on LinkedIn",
+    "ctaCV": "Download CV",
+    "cvHref": "/cv/CV-AgustinGuerreroRomero-EN.pdf",
+    "linkedinHref": "https://www.linkedin.com/in/jaguerrero-romero/",
+    "salaryNote": "Comp target: ~90k MXN (depending on scope, seniority, and arrangement)."
+  }
+}

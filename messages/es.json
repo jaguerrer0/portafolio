@@ -1,0 +1,130 @@
+{
+  "nav": {
+    "projects": "Proyectos",
+    "experience": "Experiencia",
+    "contact": "Contacto",
+    "language": "Idioma"
+  },
+  "footer": {
+    "line1": "Enfocado en impacto, arquitectura y resultados.",
+    "line2": "Deploy en Vercel · Next.js + TypeScript"
+  },
+  "home": {
+    "kicker": "Full-Stack Developer · Angular / .NET · Azure · ETL / CRM",
+    "headline": "Full‑Stack Angular/.NET con foco en arquitectura, integración y entrega confiable.",
+    "summary": "Portafolio orientado a reclutadores y hiring managers: proyectos reales, decisiones de arquitectura y señales claras de ownership. Busco roles remotos con impacto en producto y operación (Azure/DevOps/ETL/CRM).",
+    "ctaProjects": "Ver proyectos",
+    "ctaCV": "Descargar CV",
+    "ctaLinkedIn": "LinkedIn",
+    "cvHref": "/cv/CV-AgustinGuerreroRomero.pdf",
+    "linkedinHref": "https://www.linkedin.com/",
+    "positioningTitle": "Lo que ofrezco (señales de seniority)",
+    "positioning1": "Arquitectura: modularidad, calidad, performance y mantenibilidad.",
+    "positioning2": "Entrega: CI/CD, despliegues confiables, trazabilidad y documentación.",
+    "positioning3": "Negocio: priorización, reducción de riesgo y foco en métricas.",
+    "projectsTitle": "Proyectos seleccionados",
+    "projectsSubtitle": "Casos con enfoque enterprise + producto.",
+    "seeAll": "Ver detalle de proyectos →",
+    "skillsTitle": "Stack y fortalezas",
+    "skillsSubtitle": "Tecnologías y habilidades que uso para entregar valor.",
+    "skillsFrontend": "Frontend",
+    "skillsFrontendList": "Angular, TypeScript, Next.js, UI/UX pragmático, performance",
+    "skillsBackend": "Backend",
+    "skillsBackendList": ".NET (C#), APIs REST, patrones, integración, seguridad",
+    "skillsCloud": "Cloud / Data",
+    "skillsCloudList": "Azure, DevOps, ETL, SQL Server, Dynamics 365 CRM",
+    "p1": {
+      "title": "TEA+ · Rutinas con IA",
+      "tagline": "Planificador de rutinas con soporte visual y recomendaciones adaptadas.",
+      "h1": "Diseño UX orientado a cuidadores: claridad, reducción de fricción, accesibilidad.",
+      "h2": "Estructura de datos para rutinas y progreso diario (métricas y consistencia).",
+      "h3": "Capacidad de escalar a multi-perfil y multi-contexto (hogar/escuela).",
+      "a1": "Separación por dominios (profile/routine/insights).",
+      "a2": "Capa de prompts/IA desacoplada del UI.",
+      "a3": "Estrategia para cache y performance en lectura."
+    },
+    "p2": {
+      "title": "Ticketing Parque",
+      "tagline": "Flujo de compra de boletos: calendario, carrito, checkout y reglas.",
+      "h1": "Manejo de estados complejos: disponibilidad, precios, promociones.",
+      "h2": "Optimización de UX para conversión: pasos claros, validaciones.",
+      "h3": "Integración robusta con APIs y persistencia confiable.",
+      "a1": "Frontend Angular modular + state management.",
+      "a2": "API .NET con validaciones y contratos claros.",
+      "a3": "Observabilidad y trazabilidad en flujo de compra."
+    },
+    "p3": {
+      "title": "DWHtoCRM · ETL a Dynamics 365",
+      "tagline": "Integración de datos con calidad, consistencia y mapeo controlado.",
+      "h1": "Normalización y reglas de negocio para entidades CRM.",
+      "h2": "Prevención de errores por OptionSets y referencias.",
+      "h3": "Enfoque en data quality y reconciliación.",
+      "a1": "Pipelines ETL por etapas con validaciones.",
+      "a2": "Mapeo explícito + logging para auditoría.",
+      "a3": "Estrategia de reintentos y recuperación."
+    },
+    "pill1": "Full‑Stack Angular/.NET",
+    "pill2": "Azure · DevOps · ETL",
+    "pill3": "Producto + Arquitectura",
+    "name": "Agustín Guerrero",
+    "title": "Full‑Stack Developer (Angular · .NET)",
+    "location": "Bahía de Banderas / Puerto Vallarta, MX · Remoto",
+    "focusTitle": "Enfoque",
+    "focus1": "Sistemas enterprise: módulos críticos, integraciones, estabilidad.",
+    "focus2": "Arquitectura: modularidad, performance, mantenibilidad, DX.",
+    "focus3": "Entrega: CI/CD, trazabilidad, documentación y calidad.",
+    "ctaEmail": "Contactar por email",
+    "ctaGitHub": "GitHub",
+    "emailHref": "mailto:jagr15690@gmail.com",
+    "githubHref": "https://github.com/jaguerrer0",
+    "salaryNote": "Objetivo: roles remotos con alcance senior y compensación alineada (~90k MXN, según esquema/alcance).",
+    "stat1": {
+      "k": "Enfoque",
+      "v": "Angular/.NET · Entrega enterprise"
+    },
+    "stat2": {
+      "k": "Fortaleza",
+      "v": "Integraciones · ETL · Dynamics 365"
+    },
+    "stat3": {
+      "k": "Objetivo",
+      "v": "≈ 90k MXN (según alcance)"
+    }
+  },
+  "projects": {
+    "title": "Proyectos",
+    "subtitle": "Detalle y evidencia de enfoque técnico y de negocio.",
+    "note": "Aquí puedes agregar screenshots, links a repos (si aplica) y diagramas C4. Mantén el enfoque en impacto.",
+    "b1": "Problema → solución → resultados",
+    "b2": "Decisiones de arquitectura y trade-offs",
+    "b3": "Rendimiento, seguridad y confiabilidad"
+  },
+  "experience": {
+    "title": "Experiencia",
+    "subtitle": "Resumen orientado a señales de seniority y ownership.",
+    "role1": {
+      "title": "Full-Stack (Angular / .NET) · Enterprise delivery",
+      "desc": "Construcción y mantenimiento de módulos críticos con foco en estabilidad y entregables.",
+      "a": "APIs .NET con contratos claros y validaciones.",
+      "b": "UI Angular con componentes reutilizables y performance.",
+      "c": "Integración y troubleshooting en ambientes reales."
+    },
+    "role2": {
+      "title": "Integraciones / ETL · Dynamics 365",
+      "desc": "Pipelines, mapeos y calidad de datos con trazabilidad.",
+      "a": "Diseño de mapeos y reglas para entidades CRM.",
+      "b": "Logging y auditoría para diagnóstico rápido.",
+      "c": "Reducción de incidentes mediante validación temprana."
+    }
+  },
+  "contact": {
+    "title": "Contacto",
+    "subtitle": "Si buscas un perfil para ownership técnico y entregas confiables.",
+    "line1": "Disponible para roles remotos LATAM. Enfoque: Angular/.NET, Azure, Integraciones, Producto.",
+    "ctaLinkedIn": "Conectar en LinkedIn",
+    "ctaCV": "Descargar CV",
+    "cvHref": "/cv/Agustin-Guerrero-ES.pdf",
+    "linkedinHref": "https://www.linkedin.com/in/jaguerrero-romero/",
+    "salaryNote": "Target de compensación: ~90k MXN (según alcance, seniority y esquema)."
+  }
+}
