@@ -24,7 +24,7 @@ export default function ProfileCard({
   return (
     <div className="rounded-3xl border border-neutral-200 bg-white shadow-[0_24px_60px_rgba(0,0,0,0.10)] overflow-hidden">
       {/* Cover (más compacto) */}
-      <div className="relative w-full h-[300px] md:h-[340px] lg:h-[374px]">
+      <div className="relative w-full h-60 md:h-60 lg:h-79">
         <Image
           src="/img/yo.jpg"
           alt={name}

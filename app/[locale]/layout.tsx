@@ -10,7 +10,7 @@ export function generateStaticParams() {
 }
 
 export const metadata = {
-  title: "Agustín Guerrero | Full-Stack Developer (Angular/.NET)",
+  title: "José Agustín Guerrero Romero | Full-Stack Developer (Angular/.NET)",
   description: "Portfolio enfocando en impacto, arquitectura y resultados."
 };
 export const dynamic = "force-dynamic";

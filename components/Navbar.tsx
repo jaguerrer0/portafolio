@@ -9,7 +9,7 @@ export default function Navbar() {
     <header className="sticky top-0 z-40 border-b border-neutral-200/80 bg-white/75 backdrop-blur">
       <div className="mx-auto max-w-6xl px-6 py-4 flex items-center justify-between gap-4">
         <Link href="./" className="flex items-baseline gap-2">
-          <span className="font-semibold tracking-tight text-neutral-900">Agustín Guerrero</span>
+          <span className="font-semibold tracking-tight text-neutral-900">José Agustín Guerrero Romero</span>
           <span className="text-xs font-medium tracking-wide text-neutral-500">Angular · .NET · Azure</span>
         </Link>
 
